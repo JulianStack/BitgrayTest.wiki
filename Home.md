@@ -8,6 +8,6 @@ Documentación anexa:
 
 >> [Determine y describa que tipo de seguridad implementaría para esta app.](https://github.com/JulianStack/BitgrayTest/wiki/Tipo-de-seguridad)
 
->> Guía de compatibilidad de la aplicación
+>> [Guía de compatibilidad de la aplicación](https://github.com/JulianStack/BitgrayTest/wiki/Gu%C3%ADa-de-compatibilidad)
 
 
