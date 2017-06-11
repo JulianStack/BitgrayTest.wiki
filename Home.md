@@ -1,9 +1,13 @@
 Documentación anexa:
 
-• [Diagrama de componentes y paquetes](https://github.com/JulianStack/BitgrayTest/wiki/Diagrama-de-componentes)\n
-• Diagramas de despliegue.
-• Justificación de arquitectura utilizada.
-• Determine y describa que tipo de seguridad implementaría para esta app.
-• Guía de compatibilidad de la aplicación
+>> [Diagrama de componentes y paquetes](https://github.com/JulianStack/BitgrayTest/wiki/Diagrama-de-componentes)
+
+>> Diagramas de despliegue.
+
+>> Justificación de arquitectura utilizada.
+
+>> Determine y describa que tipo de seguridad implementaría para esta app.
+
+>> Guía de compatibilidad de la aplicación
 
 
