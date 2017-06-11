@@ -7,7 +7,7 @@ Esta aplicación se desarrolló con un dispositivo Samsung
 
 *Versión de android: 4.4.4
 
-*Conexión a internet (wifi - Móbil)
+*Conexión a internet.
 
 
 La aplicación no comprueba el estado de la conexión.
