@@ -4,7 +4,7 @@ Documentación anexa:
 
 >> [Diagramas de despliegue](https://github.com/JulianStack/BitgrayTest/wiki/Diagrama-de-despliegue)
 
->> Justificación de arquitectura utilizada.
+>> [Justificación de arquitectura utilizada](https://github.com/JulianStack/BitgrayTest/wiki/Justificaci%C3%B3n-de-arquitectura-utilizada).
 
 >> Determine y describa que tipo de seguridad implementaría para esta app.
 
