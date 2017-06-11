@@ -18,9 +18,9 @@ La arquitectura seleccionada para la realización de la prueba es una arquitectu
 
 1.2	Justificación.
 
-Dicha decisión fue tomada debido a la enorme mantenibilidad que esta otorga al código fuente del proyecto durante el ciclo de vida de este y a la capacidad para desarrollar ágilmente que nos brinda al equipo de programadores gracias a una definición y delegación de responsabilidades más clara y precisa,facilitando así su mantenimiento en el caso de que se deseara una longeva esperanza de vida para la aplicación y además su fácil modificación en caso de ser requerida como se mencionó anteriormente.
+Se eligió 3 capas debido a la enorme mantenibilidad que esta otorga al código fuente del proyecto durante el ciclo de vida de este y a la facilidad para desarrollar ágilmente gracias a una definición y delegación de responsabilidades más clara y precisa, simplificando así su mantenimiento en el caso de que se deseara una longeva esperanza de vida para la aplicación y además su fácil modificación en caso de ser requerida como se mencionó anteriormente.
 
-Se utilizó 3 capas porque permite una mejor delegación atómica de responsabilidades y mayor mantenibilidad del código, en cuanto al patrón utilizado MVP <<Model, View, Presenter>> es un patrón derivado de MVC <<Model, View, Controller>> pero que se adapta mejor al tipo de vistas que se manejan en Android <<Activities, Fragments>>, de esta forma los presentadores se encuentran en la capa de lógica de negocios y los activities son tratados como vistas que implementan lógica solo de su contenido visual.
+En cuanto al patrón utilizado MVP <<Model, View, Presenter>> es un patrón derivado de MVC <<Model, View, Controller>> pero que se adapta mejor al tipo de vistas que se manejan en Android <<Activities, Fragments>>, de esta forma los presentadores se encuentran en la capa de lógica de negocios y los activities son tratados como vistas que implementan lógica solo de su contenido visual.
 
 
 
