@@ -1,4 +1,6 @@
 DIAGRAMA DE COMPONENTES Y DE PAQUETES
+***
+
 
 1. Diagrama de componentes.
 
@@ -8,3 +10,5 @@ DIAGRAMA DE COMPONENTES Y DE PAQUETES
 2. Diagrama de paquetes.
 
 ![Diagrama de paquetes](https://fotos.subefotos.com/c4c02f237752965dbf315bdb2b124b3do.jpg)
+
+
