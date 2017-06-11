@@ -6,7 +6,7 @@ Documentación anexa:
 
 >> [Justificación de arquitectura utilizada](https://github.com/JulianStack/BitgrayTest/wiki/Justificaci%C3%B3n-de-arquitectura-utilizada).
 
->> Determine y describa que tipo de seguridad implementaría para esta app.
+>> [Determine y describa que tipo de seguridad implementaría para esta app.](https://github.com/JulianStack/BitgrayTest/wiki/Tipo-de-seguridad)
 
 >> Guía de compatibilidad de la aplicación
 
