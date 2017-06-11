@@ -8,11 +8,9 @@ DIAGRAMA DE COMPONENTES Y DE PAQUETES
 
 2. Diagrama de paquetes.
 
-{{https://fotos.subefotos.com/c4c02f237752965dbf315bdb2b124b3do.jpg|Diagrama de paquetes}}
+{{https://fotos.subefotos.com/1aa0e740d5b0a2a4f2c11d3a2e0a4d45o.jpg|Diagrama de paquetes}}
 
-2.1. Android Studio.
 
-{{http://thumbs.subefotos.com/56a972b1fae6007c6c49cabbdd4610dco.jpg|Paquetes}}
 
 
 
