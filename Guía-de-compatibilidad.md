@@ -10,6 +10,5 @@ Esta aplicación se desarrolló con un dispositivo Samsung
 *Conexión a internet.
 
 
-La aplicación no comprueba el estado de la conexión.
 
 
