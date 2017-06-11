@@ -1,6 +1,6 @@
 GUÍA DE COMPATIBILIDAD
 
-Esta aplicación se desarrolló con un dispositivo Samsung 
+Esta aplicación se desarrolló con un dispositivo Android 
 
 
 *Memoria Ram: 2GB.
