@@ -4,5 +4,6 @@ Para esta app puedo utilizar servicios rest con peticiones https entre el client
 de esta forma podemos manejar un toquen de sesión en la aplicación para que el usuario esté autenticado desde un solo dispositivo y garantizamos que los WebService serán consumidos desde un dispositivo android y desde la aplicación.
 
 ANIMACIONES
+
 Para la fluidez de las animaciones podríamos correr un servicio en background que se encargue de correr el loop
 y por medio de un receiver actualizar la ubicación del marcador.  
