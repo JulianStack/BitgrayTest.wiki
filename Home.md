@@ -2,7 +2,7 @@ Documentación anexa:
 
 >> [Diagrama de componentes y paquetes](https://github.com/JulianStack/BitgrayTest/wiki/Diagrama-de-componentes-y-de-paquetes)
 
->> Diagramas de despliegue.
+>> [Diagramas de despliegue](https://github.com/JulianStack/BitgrayTest/wiki/Diagrama-de-despliegue)
 
 >> Justificación de arquitectura utilizada.
 
