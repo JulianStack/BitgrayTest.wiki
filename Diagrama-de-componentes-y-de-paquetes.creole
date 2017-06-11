@@ -1,5 +1,4 @@
 DIAGRAMA DE COMPONENTES Y DE PAQUETES
-***
 
 
 1. Diagrama de componentes.
