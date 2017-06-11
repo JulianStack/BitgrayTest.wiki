@@ -5,4 +5,4 @@ de esta forma podemos manejar un toquen de sesión en la aplicación para que el
 
 ANIMACIONES
 
-Para la fluidez de las animaciones podríamos correr un servicio en background que se encargue de correr el loop (Animación de marcadores) mas veces por segundo y por medio de un receiver actualizar la ubicación del marcador.  
+Para la mejorar fluidez de las animaciones podríamos correr un servicio en background que se encargue de correr el loop (Animación de marcadores) mas veces por segundo y por medio de un receiver actualizar la ubicación del marcador.  
