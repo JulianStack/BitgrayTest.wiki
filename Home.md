@@ -1,6 +1,6 @@
 Documentación anexa:
 
->> [Diagrama de componentes y paquetes](https://github.com/JulianStack/BitgrayTest/wiki/Diagrama-de-componentes)
+>> [Diagrama de componentes y paquetes](https://github.com/JulianStack/BitgrayTest/wiki/Diagrama-de-componentes-y-de-paquetes)
 
 >> Diagramas de despliegue.
 
